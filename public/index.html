@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmarks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <span class="navbar-title">Bookmarks</span>
+
+    <div class="dropdown" id="dropdown">
+      <button class="dropdown-toggle" id="dropdownToggle" aria-expanded="false">
+        My Bookmarks ▾
+      </button>
+      <ul class="dropdown-menu" id="dropdownMenu" role="listbox">
+        <li class="empty-state">No bookmarks yet</li>
+      </ul>
+    </div>
+
+    <div class="save-form">
+      <div class="input-wrapper">
+        <input
+          type="url"
+          id="urlInput"
+          placeholder="https://example.com"
+          autocomplete="off"
+          aria-label="URL"
+        />
+        <ul class="autocomplete-list" id="autocompleteList" role="listbox"></ul>
+      </div>
+      <input
+        type="text"
+        id="titleInput"
+        placeholder="Title"
+        aria-label="Title"
+      />
+      <button id="saveBtn">Save</button>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <p class="hint">Enter a URL and title above to save a bookmark.</p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
